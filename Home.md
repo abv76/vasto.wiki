@@ -1,0 +1,2 @@
+Welcome to the vasto wiki!
+origin:f2ecd322d9d44ee8af7fd8695175f55a0fb0b4db
